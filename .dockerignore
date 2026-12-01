@@ -1,0 +1,11 @@
+.env
+.venv
+__pycache__
+*.py[cod]
+data
+database/data
+work
+.git
+.pytest_cache
+.ruff_cache
+

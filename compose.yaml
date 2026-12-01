@@ -1,0 +1,17 @@
+services:
+  fitcheck:
+    build: .
+    ports:
+      - "8000:8000"
+    env_file:
+      - path: .env
+        required: false
+    environment:
+      FITCHECK_DATA_DIR: /app/database/data
+    volumes:
+      - fitcheck-data:/app/database/data
+    restart: unless-stopped
+
+volumes:
+  fitcheck-data:
+
